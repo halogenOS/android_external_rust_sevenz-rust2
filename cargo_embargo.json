@@ -1,0 +1,6 @@
+{
+  "features": [],
+  "min_sdk_version": "29",
+  "module_blocklist": ["libsevenz_rust2_shared"],
+  "run_cargo": false
+}
